@@ -7,7 +7,7 @@ const MySkills = () => {
     const [skills, setSkills] = useState([]);
 
     useEffect(() => {
-        fetch("skills.json")
+        fetch("/skills.json")
             .then((res) => res.json())
             .then((data) => setSkills(data));
     }, []);
@@ -32,9 +32,11 @@ const MySkills = () => {
                     >
                         <Img
                             src={skill.image}
-                            alt={`Skill ${skill.id}`}
+                            alt={skill.name || `Skill ${skill.id}`}
                             className="w-24 h-24 mx-auto object-contain"
                         />
+                        <p className="text-center mt-2 font-semibold">{skill.name}</p>
+                        <p className="text-center text-sm text-gray-500">{skill.category}</p>
                     </li>
                 ))}
             </ul>

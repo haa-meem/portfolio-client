@@ -5,9 +5,13 @@ const Navbar = () => {
     const navLists = <>
         <li><Link to="banner" spy={true} smooth={true} offset={-70} duration={500}>Home</Link></li>
         <li><Link to="about" spy={true} smooth={true} offset={-70} duration={500}>About Me</Link></li>
+        <li><Link to="video-resume" spy={true} smooth={true} offset={-70} duration={500}>Video Resume</Link></li>
         <li><Link to="projects" spy={true} smooth={true} offset={-70} duration={500}>Projects</Link></li>
-        <li><Link to="skills" spy={true} smooth={true} offset={-70} duration={500}>Skills</Link></li>
-        <li><Link to="contact" spy={true} smooth={true} offset={-70} duration={500}>Contact Me</Link></li>
+                <li><Link to="skills" spy={true} smooth={true} offset={-70} duration={500}>Skills</Link></li>
+        <li><Link to="education" spy={true} smooth={true} offset={-70} duration={500}>Education</Link></li>
+        <li><Link to="beyond-code" spy={true} smooth={true} offset={-70} duration={500}>Beyond Code</Link></li>
+        <li><Link to="blog" spy={true} smooth={true} offset={-70} duration={500}>Blog</Link></li>
+        <li><Link to="contact" spy={true} smooth={true} offset={-70} duration={500}>Contact Me</Link></li>
     </>
 
     return (

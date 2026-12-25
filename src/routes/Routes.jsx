@@ -3,7 +3,8 @@ import {
 } from "react-router-dom";
 import Main from "../layouts/Main";
 import Home from "../pages/Home/Home/Home";
-import Projects from "../pages/Home/Projects/Projects";
+import ProjectDetails from "../pages/ProjectDetails/ProjectDetails";
+import BlogDetails from "../pages/BlogDetails/BlogDetails";
 
 export const router = createBrowserRouter([
     {
@@ -15,8 +16,12 @@ export const router = createBrowserRouter([
                 element: <Home></Home>
             },
             {
-                path: '#projects',
-                element: <Projects></Projects>
+                path: '/projects/:id',
+                element: <ProjectDetails></ProjectDetails>
+            },
+            {
+                path: '/blog/:slug',
+                element: <BlogDetails></BlogDetails>
             }
         ]
     },

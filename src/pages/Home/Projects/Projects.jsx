@@ -8,7 +8,7 @@ const Projects = () => {
     const [projects, setProjects] = useState([]);
 
     useEffect(() => {
-        fetch('projects.json')
+        fetch('/projects.json')
             .then((res) => res.json())
             .then((data) => setProjects(data));
     }, []);
@@ -30,17 +30,7 @@ const Projects = () => {
         };
     }, []);
 
-    const openModal = (id) => {
-        const modal = document.getElementById(id);
-        modal.showModal();
-    };
-
-    const closeModal = (id) => {
-        const modal = document.getElementById(id);
-        modal.close();
-    };
-
-    return (
+        return (
         <div id="projects">
             <h1 className="text-center font-bold text-5xl my-5">My Projects</h1>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 m-3">
@@ -58,26 +48,7 @@ const Projects = () => {
                             </div>
                         </figure>
                         <div className="card-body items-center text-center">
-                            <button className="btn" onClick={() => openModal(project.id)}><FaInfo></FaInfo>Details</button>
-                            <dialog id={project.id} className="modal modal-bottom sm:modal-middle">
-                                <form method="dialog" className="modal-box">
-                                    <h3 className="font-bold text-2xl">Features</h3>
-                                    <ul className="list-disc ml-6 text-left">
-                                        {project.features.map((feature, index) => (
-                                            <li key={index}>{feature}</li>
-                                        ))}
-                                    </ul>
-                                    <h3 className="font-bold text-xl">Technologies</h3>
-                                    <ul className="list-disc text-left ml-6">
-                                        {project.technologies.map((technology, index) => (
-                                            <li key={index}>{technology}</li>
-                                        ))}
-                                    </ul>
-                                    <div className="modal-action">
-                                        <button className="btn" onClick={() => closeModal(project.id)}>Close</button>
-                                    </div>
-                                </form>
-                            </dialog>
+                            <Link to={`/projects/${project.id}`} className="btn"><FaInfo></FaInfo>Details</Link>
                             <div className="card-actions">
                                 <Link target="_blank" to={project.client}><button className="btn btn-outline btn-info btn-xs sm:btn-sm"><FaGithub></FaGithub>Client Side</button></Link>
                                 <Link target="_blank" to={project.server}><button className="btn btn-outline btn-success btn-xs sm:btn-sm"><FaGithub></FaGithub>Server Side</button></Link>

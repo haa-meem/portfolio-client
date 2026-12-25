@@ -1,7 +1,10 @@
 [
   {
     "id": 1,
+    "name": "Chef Hut",
     "image": "chef_hut.png",
+    "overview": "Chef Hut is a recipe website with a collection of Chinese recipes from various chefs.",
+    "purpose": "To let users browse, search and review recipes and let chefs share their own recipes.",
     "features": [
       "Recipe database: The website contains a large collection of Chinese recipes from various chefs. Users can search for recipes by cuisine, ingredient, or chef.",
       "Chef profiles: Each chef has a profile page that includes their bio, photo, and a list of their recipes. Users can follow their favorite chefs to stay updated on their latest creations.",
@@ -15,11 +18,22 @@
     ],
     "client": "https://github.com/haa-meem/chef-hut-client",
     "server": "https://github.com/haa-meem/chef-hut-server",
-    "live": "https://chef-recipe-hunter-78e93.web.app/"
+    "live": "https://chef-recipe-hunter-78e93.web.app/",
+    "challenges": [
+      "Organizing recipe data so users can search by cuisine, ingredient or chef.",
+      "Making the interface usable on both desktop and mobile devices."
+    ],
+    "improvements": [
+      "Add user accounts and saved favorite recipes.",
+      "Add more advanced filtering and sorting options."
+    ]
   },
   {
     "id": 2,
+    "name": "Superhero Toy Store",
     "image": "superhero_toy_store.png",
+    "overview": "Superhero Toy Store showcases a range of superhero toys with details, ratings and reviews.",
+    "purpose": "To provide an online store experience for browsing and reviewing superhero toys.",
     "features": [
       "Extensive toy collection: The website showcases a diverse range of superhero toys, including action figures, vehicles, playsets, and role-play costumes.",
       "User-friendly navigation: The website provides intuitive navigation to help users easily browse through different toy categories and sub-categories.",
@@ -34,11 +48,22 @@
     ],
     "client": "https://github.com/haa-meem/superhero-toy-store-client",
     "server": "https://github.com/haa-meem/superhero-toy-store-server",
-    "live": "https://superhero-toy-store-9ad2e.web.app/"
+    "live": "https://superhero-toy-store-9ad2e.web.app/",
+    "challenges": [
+      "Displaying detailed product information clearly across screen sizes.",
+      "Connecting the frontend to backend APIs and handling data consistently."
+    ],
+    "improvements": [
+      "Add a cart and checkout flow.",
+      "Add search and category filtering."
+    ]
   },
   {
     "id": 3,
+    "name": "Lingua Camp",
     "image": "lingua_camp.png",
+    "overview": "Lingua Camp offers language immersion programs with interactive learning resources.",
+    "purpose": "To present camp programs, instructors and learning resources for language learners.",
     "features": [
       "Language immersion programs: Lingua Camp offers a variety of language immersion programs, where children can learn and practice different languages in a fun and interactive environment.",
       "Experienced language instructors: The camp boasts a team of experienced and qualified language instructors who create dynamic and effective language learning lessons.",
@@ -53,6 +78,14 @@
     ],
     "client": "https://github.com/haa-meem/lingua-camp-client",
     "server": "https://github.com/haa-meem/lingua-camp-server",
-    "live": "https://lingua-camp.web.app/"
+    "live": "https://lingua-camp.web.app/",
+    "challenges": [
+      "Presenting program details and schedules in a clear way.",
+      "Keeping the site responsive for both desktop and mobile users."
+    ],
+    "improvements": [
+      "Add online enrollment and payment support.",
+      "Add progress tracking for learners."
+    ]
   }
 ]

@@ -1,50 +1,14 @@
 [
-    {
-        "id": 1,
-        "image": "HTML5.png"
-    },
-    {
-        "id": 2,
-        "image": "CSS3.png"
-    },
-    {
-        "id": 3,
-        "image": "Javascript.png"
-    },
-    {
-        "id": 4,
-        "image": "Bootstrap.png"
-    },
-    {
-        "id": 5,
-        "image": "Tailwind_CSS.png"
-    },
-    {
-        "id": 6,
-        "image": "ReactJS.png"
-    },
-    {
-        "id": 7,
-        "image": "ViteJS.png"
-    },
-    {
-        "id": 8,
-        "image": "NodeJS.png"
-    },
-    {
-        "id": 9,
-        "image": "ExpressJS.png"
-    },
-    {
-        "id": 10,
-        "image": "Firebase.png"
-    },
-    {
-        "id": 11,
-        "image": "Netlify.png"
-    },
-    {
-        "id": 12,
-        "image": "MongoDB.png"
-    }
+    { "id": 1, "name": "HTML5", "category": "Frontend", "image": "HTML5.png" },
+    { "id": 2, "name": "CSS3", "category": "Frontend", "image": "CSS3.png" },
+    { "id": 3, "name": "JavaScript", "category": "Frontend", "image": "Javascript.png" },
+    { "id": 4, "name": "Bootstrap", "category": "Frontend", "image": "Bootstrap.png" },
+    { "id": 5, "name": "Tailwind CSS", "category": "Frontend", "image": "Tailwind_CSS.png" },
+    { "id": 6, "name": "React", "category": "Frontend", "image": "ReactJS.png" },
+    { "id": 7, "name": "Vite", "category": "Tools", "image": "ViteJS.png" },
+    { "id": 8, "name": "Node.js", "category": "Backend", "image": "NodeJS.png" },
+    { "id": 9, "name": "Express.js", "category": "Backend", "image": "ExpressJS.png" },
+    { "id": 10, "name": "Firebase", "category": "Backend/Services", "image": "Firebase.png" },
+    { "id": 11, "name": "Netlify", "category": "Deployment", "image": "Netlify.png" },
+    { "id": 12, "name": "MongoDB", "category": "Database", "image": "MongoDB.png" }
 ]

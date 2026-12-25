@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "slug": "one",
+    "title": "My Journey from Learning Web Development to Building Full-Stack Applications",
+    "date": "2023",
+    "excerpt": "How I moved from HTML, CSS and JavaScript fundamentals to building full-stack MERN applications.",
+    "content": [
+      "I started learning web development in 2023. At first I focused on HTML, CSS and JavaScript to understand how pages are structured and styled.",
+      "After the basics, I learned React to build interactive user interfaces. Then I added Node.js, Express.js and MongoDB to build complete applications with a backend and database.",
+      "Building projects like Chef Hut, Superhero Toy Store and Lingua Camp helped me connect frontend and backend concepts and understand real development workflows."
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "two",
+    "title": "Lessons I Learned While Building My First Full-Stack Projects",
+    "date": "2023",
+    "excerpt": "Practical lessons from building and debugging my first full-stack projects.",
+    "content": [
+      "My first full-stack projects taught me the value of planning before coding. Clear requirements and simple designs saved time later.",
+      "I learned to handle API integration, form validation and responsive layouts. Debugging became easier when I tested features one at a time.",
+      "I also learned that small improvements, such as better loading states and clearer error messages, make applications feel more complete."
+    ]
+  }
+]
